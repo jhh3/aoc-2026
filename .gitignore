@@ -1,0 +1,4 @@
+/target
+# Puzzle inputs are personal; Advent of Code asks people not to publish them.
+/inputs/*.txt
+.env
