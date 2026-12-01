@@ -22,4 +22,4 @@ Inputs land in `inputs/` and aren't committed. Advent of Code asks that inputs n
 
 | Day | Puzzle | Stars |
 |---|---|---|
-| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ |
+| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐⭐ |
